@@ -1,0 +1,25 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% load static %}
+
+    <link rel="stylesheet" href="{% static 'smileyapp/css/style.css' %}">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smiley Face</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Canvas Smiley Face</h1>
+    <p>A smiley face created using HTML5 Canvas and JavaScript</p>
+
+    <canvas id="smileyCanvas" width="500" height="500">
+        Your browser does not support Canvas.
+    </canvas>
+
+    <script src="{% static 'smileyapp/js/script.js' %}"></script>
+    <link rel="stylesheet" href="{% static 'smileyapp/css/style.css' %}">
+</body>
+</html>
