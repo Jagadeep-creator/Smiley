@@ -149,6 +149,7 @@ window.onload = function () {
 
 ## OUTPUT:
 
+<img width="1435" height="780" alt="image" src="https://github.com/user-attachments/assets/4caa3d59-e45d-4427-9a64-5d67d05dc87c" />
 
 
 
