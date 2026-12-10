@@ -22,8 +22,8 @@ Use CSS to create an attractive webpage and properly align the Canvas.
 Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## PROGRAM:
-
-''' HTML : 
+```
+HTML : 
 {% load static %}
 <!DOCTYPE html>
 <html lang="en">
@@ -141,7 +141,8 @@ window.onload = function () {
     ctx.beginPath();
     ctx.arc(250, 250, 12, 0, Math.PI * 2);
     ctx.fillStyle = "#FF8C00";
-    ctx.fill(); '''
+    ctx.fill(); 
+```
 
 
 
